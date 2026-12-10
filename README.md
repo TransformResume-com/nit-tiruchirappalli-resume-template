@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-tiruchirappalli-resume-template?ref=github)
 
-![NIT Tiruchirappalli Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25755-569c-73b3-a890-ddfdf7335a7f/1796765877401.webp)
+![NIT Tiruchirappalli Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25755-569c-73b3-a890-ddfdf7335a7f/1796765877401.webp)
 
 [Download the sample PDF](nit-tiruchirappalli-resume-template.pdf)
 
